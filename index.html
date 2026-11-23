@@ -2,83 +2,144 @@
 <html lang="ru">
 <head>
     <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Автомобили</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<div>
-    <h1>Автомобили</h1>
-    <ul>
-        <li><a href="index.html"><b>Главная</b></a></li>
-        <li><a href="car.html">Porsche 911, Германия</a></li>
-        <li><a href="table.html">Список автомобилей</a></li>
-    </ul>
+<ul class="menu">
+    <li class="active"><a href="index.html">Главная</a></li>
+    <li><a href="car.html">Porsche 911</a></li>
+    <li><a href="table.html">Список автомобилей</a></li>
+    <li><a href="#about">О сайте</a></li>
+</ul>
+
+<div class="bar">
+    <h1>Автомобили: от Ford Model T до электромобилей</h1>
+    <form action="#" method="get">
+        <input type="search" name="q" placeholder="Поиск по сайту" aria-label="Поиск по сайту">
+        <button type="submit">Найти</button>
+    </form>
 </div>
-<hr>
 
-<div>
-    <h2>
-        Галерея
-    </h2>
-    <a href="car.html"><img src="images/porsche-911.jpg" alt="Porsche 911" width="200" height="130"></a>
-    <img src="images/bugatti-chiron.jpg" alt="Bugatti Chiron" width="200" height="130">
-    <img src="images/lada-niva.jpg" alt="Lada Niva" width="200" height="130">
-    <img src="images/tesla-model-s.jpg" alt="Tesla Model S" width="200" height="130">
-    <img src="images/ford-mustang.jpg" alt="Ford Mustang" width="200" height="130">
+<div class="page">
+
+    <!-- 1. большие картинки -->
+    <div class="banner">
+        <a class="a" href="car.html"><img src="images/porsche-911.jpg" alt="Porsche 911"></a>
+        <img class="b" src="images/bugatti-chiron.jpg" alt="Bugatti Chiron">
+        <img class="c" src="images/ford-mustang.jpg" alt="Ford Mustang">
+        <img class="d" src="images/tesla-model-s.jpg" alt="Tesla Model S">
+        <img class="e" src="images/lada-niva.jpg" alt="Lada Niva">
+    </div>
+
+    <!-- 2. ряд маленьких квадратов -->
+    <div class="top">
+        <div class="item">
+            <img src="images/ford-model-t.jpg" alt="Ford Model T">
+            <h2>Ford Model T</h2>
+            <p>Первый массовый автомобиль <a href="table.html">…</a></p>
+        </div>
+        <div class="row">
+            <div class="item">
+                <img src="images/ferrari-f40.jpg" alt="Ferrari F40">
+                <h2>Ferrari F40</h2>
+                <p>Суперкар 1987 года <a href="table.html">…</a></p>
+            </div>
+            <div class="item">
+                <img src="images/toyota-supra.jpg" alt="Toyota Supra">
+                <h2>Toyota Supra</h2>
+                <p>Купе с 1978 года <a href="table.html">…</a></p>
+            </div>
+            <div class="item">
+                <img src="images/lamborghini-aventador.jpg" alt="Lamborghini Aventador">
+                <h2>Lamborghini Aventador</h2>
+                <p>Атмосферный V12 <a href="table.html">…</a></p>
+            </div>
+            <div class="item">
+                <img src="images/nissan-gt-r.jpg" alt="Nissan GT-R">
+                <h2>Nissan GT-R</h2>
+                <p>Полный привод, 480 л.с. <a href="table.html">…</a></p>
+            </div>
+            <div class="item">
+                <img src="images/volkswagen-beetle.jpg" alt="Volkswagen Beetle">
+                <h2>Volkswagen Beetle</h2>
+                <p>Более 21 млн экземпляров <a href="table.html">…</a></p>
+            </div>
+        </div>
+        <div class="item">
+            <img src="images/jaguar-e-type.jpg" alt="Jaguar E-Type">
+            <h2>Jaguar E-Type</h2>
+            <p>Дебют в 1961 году <a href="table.html">…</a></p>
+        </div>
+    </div>
+
+    <!-- 3. нижний блок: левая колонка, центр, правая колонка -->
+    <div class="bottom">
+
+        <div class="side">
+            <div class="item">
+                <img src="images/mclaren-720s.jpg" alt="McLaren 720S">
+                <h2>McLaren 720S</h2>
+                <p>Карбоновый монокок <a href="table.html">…</a></p>
+            </div>
+            <div class="item">
+                <img src="images/lexus-lfa.jpg" alt="Lexus LFA">
+                <h2>Lexus LFA</h2>
+                <p>Тираж 500 экземпляров <a href="table.html">…</a></p>
+            </div>
+            <div class="item">
+                <img src="images/honda-nsx.jpg" alt="Honda NSX">
+                <h2>Honda NSX</h2>
+                <p>Алюминиевый кузов <a href="table.html">…</a></p>
+            </div>
+        </div>
+
+        <div class="features">
+            <div class="card cyan" id="about">
+                <img src="images/benz-patent-motorwagen.jpg" alt="Benz Patent-Motorwagen">
+                <h2>Первые автомобили</h2>
+                <p>Первым автомобилем с бензиновым двигателем считается Benz Patent-Motorwagen, запатентованный Карлом Бенцем в 1886 году.</p>
+                <p>В 1908 году появился Ford Model T, а с 1913 года его начали собирать на конвейере. Это сделало автомобиль доступным для миллионов людей.</p>
+                <p>Позднее появились спортивные модели, внедорожники и электромобили. Все они собраны в таблице на этом сайте.</p>
+                <a class="btn" href="table.html">Подробнее»</a>
+            </div>
+            <div class="card pink">
+                <h2>Электромобили</h2>
+                <p>Современные электромобили по динамике не уступают суперкарам: Tesla Model S Plaid развивает около 1020 л.с., а Porsche Taycan Turbo S около 761 л.с.</p>
+                <p>Часть моделей выпускается как гибриды: BMW i8 и Volvo XC90 T8 сочетают двигатель внутреннего сгорания и электромотор.</p>
+                <p>Тип двигателя каждой модели можно посмотреть и отфильтровать в таблице.</p>
+                <img src="images/porsche-taycan.jpg" alt="Porsche Taycan">
+                <a class="btn" href="table.html">Подробнее»</a>
+            </div>
+        </div>
+
+        <div class="side">
+            <div class="item">
+                <img src="images/audi-quattro.jpg" alt="Audi Quattro">
+                <h2>Audi Quattro</h2>
+                <p>Постоянный полный привод <a href="table.html">…</a></p>
+            </div>
+            <div class="item">
+                <img src="images/mazda-mx-5.jpg" alt="Mazda MX-5">
+                <h2>Mazda MX-5</h2>
+                <p>Самый массовый родстер <a href="table.html">…</a></p>
+            </div>
+            <div class="item">
+                <img src="images/rolls-royce-phantom.jpg" alt="Rolls-Royce Phantom">
+                <h2>Rolls-Royce Phantom</h2>
+                <p>Флагман марки <a href="table.html">…</a></p>
+            </div>
+        </div>
+
+    </div>
+
 </div>
-<hr>
 
-<div>
-    <h2>
-        Bugatti Chiron, Франция
-    </h2>
-    <img src="images/bugatti-chiron-big.jpg" alt="Bugatti Chiron" width="300" height="200" align="left" hspace="10">
-    <p>
-        Гиперкар, представленный в марте 2016 года на Женевском автосалоне. Автомобиль производится в Молсайме (Франция) и считается преемником Bugatti Veyron.
-    </p>
-    <p>
-        Под капотом установлен 8-литровый двигатель W16 с четырьмя турбонагнетателями мощностью около 1500 л.с. Разгон до 100 км/ч занимает менее 2,5 секунды.
-    </p>
-    <p>
-        Выпуск ограничен: планировалось построить 500 экземпляров. Электронный ограничитель скорости настроен на 420 км/ч.
-    </p>
-    <br>
-    <hr>
-
-    <h2>
-        Lada Niva, Россия
-    </h2>
-    <img src="images/lada-niva-big.jpg" alt="Lada Niva" width="300" height="200" align="left" hspace="10">
-    <p>
-        Внедорожник ВАЗ-2121 «Нива» выпускается с 1977 года. Это один из первых серийных легковых автомобилей с несущим кузовом и постоянным полным приводом.
-    </p>
-    <p>
-        Автомобиль известен проходимостью, простотой конструкции и ремонтопригодностью. Модель выпускается до сих пор и является одним из самых долгоживущих автомобилей в мире.
-    </p>
-    <br>
-    <hr>
-
-    <h3>
-        Что можно найти на сайте
-    </h3>
-    <ol>
-        <li>Подробное описание одной из моделей.</li>
-        <li>Таблицу с характеристиками автомобилей.</li>
-        <li>Форму для построения графиков, фильтрации и сортировки данных.</li>
-    </ol>
-
-    <details>
-        <summary>О сайте</summary>
-        <p>
-            Сайт посвящён автомобилям разных стран и эпох: от Ford Model T до современных электромобилей.
-        </p>
-    </details>
-</div>
-<hr>
-
-<div>
-    Б9124-09.03.04(2) Абурао Максим Сюнъитиевич
-</div>
+<footer>
+    Б9124-09.03.04(2), Абурао М. С.
+</footer>
 
 </body>
 </html>
